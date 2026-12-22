@@ -7,7 +7,7 @@ import os
 class CoolApp:
     def __init__(self, root):
         self.root = root
-        self.root.title("🔥 КРУТОЕ ПРИЛОЖЕНИЕ 🔥")
+        self.root.title("🔥 КРУТОЕ  НО ТАК СЕБЕ РИЛОЖЕНИЕ 🔥")
         self.root.geometry("600x500")
         self.root.configure(bg="#1e1e2e")
 
@@ -19,7 +19,7 @@ class CoolApp:
 
     def setup_ui(self):
         title = tk.Label(
-            self.root, text="⚡ ГЕНЕРАТОР ЗАДАЧ ⚡",
+            self.root, text="⚡ ГЕНЕРАТОР ТУПЫХ ЗАДАЧ ⚡",
             font=("Arial", 20, "bold"), fg="#cba6f7", bg="#1e1e2e"
         )
         title.pack(pady=15)
@@ -36,7 +36,7 @@ class CoolApp:
         self.entry.bind("<Return>", lambda e: self.add_task())
 
         btn_add = tk.Button(
-            frame, text="➕ Добавить", command=self.add_task,
+            frame, text="➕ Добавить фигню", command=self.add_task,
             bg="#a6e3a1", fg="#1e1e2e", font=("Arial", 11, "bold"),
             relief="flat", padx=15, cursor="hand2"
         )
